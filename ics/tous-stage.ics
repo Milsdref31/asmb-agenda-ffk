@@ -8,64 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:7ac95f44788cc93a9c10@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Stage national tous grades zone nord
-LOCATION:Espace Suzanne REGNIER - Baisieux (59)
-DESCRIPTION:Stage · National\nFiche : https://www.ffkarate.fr/calendrier/
- stage-national-tous-grades-zone-nord/
-URL:https://www.ffkarate.fr/calendrier/stage-national-tous-grades-zone-nor
- d/
-CATEGORIES:Stage
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Stage national tous grades zone nord
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0ea2793efecc4ad40450@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART:20261125T190000
-DTEND:20261125T210000
-SUMMARY:Stage Self Defense Féminin
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-self-defense-feminin
- /
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-self-defen
- se-feminin/
-CATEGORIES:Stage
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Stage Self Defense Féminin
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:96607dcac0054ea92cff@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART:20261125T190000
-DTEND:20261125T210000
-SUMMARY:Stage de Self Defense Féminin (AKDC)
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-self-defense-femi
- nin-akdc/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-self-de
- fense-feminin-akdc/
-CATEGORIES:Stage
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Stage de Self Defense Féminin (AKDC)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:732dfa9f76699f4ae6cd@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Stage de Noël (avec AKDC)
@@ -83,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aad2fbcfa8860d99dde4@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270117T100000
 DTEND:20270117T123000
 SUMMARY:Stage Régional Karaté Do
@@ -100,8 +44,27 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:319652e9b7858b169512@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Stage régional kata & kumité
+LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
+DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite
+ -5/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-k
+ ata-kumite-5/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage régional kata & kumité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:63e04030c76cbafc6e1a@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Stage Kumité / Kata
@@ -119,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c390f017ef2f0963edc@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270206T090000
 DTEND:20270206T120000
 SUMMARY:Stage Karaté Santé
@@ -136,25 +99,27 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d1471be431f56a8fa601@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+UID:4b0b0a46db6a1a8b98e1@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-SUMMARY:Stage Kumité / Kata
+SUMMARY:Stage régional kata / kumité
 LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
 DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-kumite/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-kumite/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite
+ -6/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-k
+ ata-kumite-6/
 CATEGORIES:Stage
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Stage Kumité / Kata
+DESCRIPTION:Demain : Stage régional kata / kumité
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8763f61cb61551b4395@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270213T140000
 DTEND:20270213T180000
 SUMMARY:Stage passage de grades
@@ -172,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16b598ac2a71746bd979@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Stage Kumité / Kata (date à confirmer)
@@ -190,8 +155,29 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e9b64c38428c6018aec2@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270306T153000
+DTEND:20270306T173000
+SUMMARY:Stage Armes traditionnelles (intervenant Auguste Torregrossa)
+LOCATION:Maison des Sports 2 rue du 11 Novembre 1918 71100 Chalon-sur-Saô
+ ne
+DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-armes-traditionnelle
+ s-intervenant-auguste-torregrossa-4/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-armes-trad
+ itionnelles-intervenant-auguste-torregrossa-4/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage Armes traditionnelles (intervenant Auguste Torr
+ egrossa)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ff9890ce7a95f5f0174e@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:Stage Kata / Kumité en Franche-Comté

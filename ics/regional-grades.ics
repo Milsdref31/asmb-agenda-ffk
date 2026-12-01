@@ -8,11 +8,31 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:eb2866b5a2827903f248@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20261212T140000
+DTEND:20261212T160000
+SUMMARY:Préparation aux Grades (intervenant Didier Gaugy)
+LOCATION:Dojo de Baume les Dames (25)
+DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
+ //sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-grades-in
+ tervenant-didier-gaugy/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-
+ grades-intervenant-didier-gaugy/
+CATEGORIES:Grades
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Préparation aux Grades (intervenant Didier Gaugy)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b2fb686ed24523bea3ae@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Passage de grade 5 DAN en Franche-Comté
+LOCATION:7 rue auguste Jouchoux 25000 Besancon
 DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
  //sites.ffkarate.fr/bourgognefranchecomte/event/passage-de-grade-5-dan-en
  -franche-comte/
@@ -26,8 +46,29 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:61b4bbac4c8a84f93b61@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270227T140000
+DTEND:20270227T170000
+SUMMARY:Rencontre / Cohésion Technico – pédagogique régionale (dés l
+ e 1er Kyu)
+LOCATION:Gymnase Thevenin de l’île St Laurent à Châlon sur Saône
+DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
+ //sites.ffkarate.fr/bourgognefranchecomte/event/rencontre-cohesion-techni
+ co-pedagogique-regionale-des-le-1er-kyu/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/rencontre-cohesi
+ on-technico-pedagogique-regionale-des-le-1er-kyu/
+CATEGORIES:Grades
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Rencontre / Cohésion Technico – pédagogique régi
+ onale (dés le 1er Kyu)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6664edfbc4b5ee06bcd0@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270619T080000
 DTEND:20270619T140000
 SUMMARY:Passage de Grade 5 DAN

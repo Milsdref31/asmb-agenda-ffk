@@ -7,4 +7,44 @@ X-WR-CALNAME:Formations FFK régional (ASMB Karaté)
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:76e645266672323b12cc@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20261212T140000
+DTEND:20261212T160000
+SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
+LOCATION:Clerval (25)
+DESCRIPTION:Formation · Régional (Bourgogne-Franche-Comté)\nFiche : htt
+ ps://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage
+ -intervenant-patrick-beaubernard-3/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larb
+ itrage-intervenant-patrick-beaubernard-3/
+CATEGORIES:Formation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Formation à l’arbitrage (intervenant Patrick Beaub
+ ernard)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4335b8ea26a61aae955c@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270313T140000
+DTEND:20270313T160000
+SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
+LOCATION:Salle d’évolution au Sol - Chatenoy le Royal
+DESCRIPTION:Formation · Régional (Bourgogne-Franche-Comté)\nFiche : htt
+ ps://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage
+ -intervenant-patrick-beaubernard-4/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larb
+ itrage-intervenant-patrick-beaubernard-4/
+CATEGORIES:Formation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Formation à l’arbitrage (intervenant Patrick Beaub
+ ernard)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

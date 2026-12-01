@@ -8,122 +8,47 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:0ea2793efecc4ad40450@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART:20261125T190000
-DTEND:20261125T210000
-SUMMARY:Stage Self Defense Féminin
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-self-defense-feminin
- /
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-self-defen
- se-feminin/
-CATEGORIES:Stage
+UID:76e645266672323b12cc@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20261212T140000
+DTEND:20261212T160000
+SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
+LOCATION:Clerval (25)
+DESCRIPTION:Formation · Régional (Bourgogne-Franche-Comté)\nFiche : htt
+ ps://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage
+ -intervenant-patrick-beaubernard-3/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larb
+ itrage-intervenant-patrick-beaubernard-3/
+CATEGORIES:Formation
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Stage Self Defense Féminin
+DESCRIPTION:Demain : Formation à l’arbitrage (intervenant Patrick Beaub
+ ernard)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:96607dcac0054ea92cff@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART:20261125T190000
-DTEND:20261125T210000
-SUMMARY:Stage de Self Defense Féminin (AKDC)
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-self-defense-femi
- nin-akdc/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-self-de
- fense-feminin-akdc/
-CATEGORIES:Stage
+UID:eb2866b5a2827903f248@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20261212T140000
+DTEND:20261212T160000
+SUMMARY:Préparation aux Grades (intervenant Didier Gaugy)
+LOCATION:Dojo de Baume les Dames (25)
+DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
+ //sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-grades-in
+ tervenant-didier-gaugy/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-
+ grades-intervenant-didier-gaugy/
+CATEGORIES:Grades
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Stage de Self Defense Féminin (AKDC)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bcc4855edeeccd7d2a9d@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Coupe combat PB bourg franche comte
-LOCATION:Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)
-DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
- https://sites.ffkarate.fr/bourgognefranchecomte/event/coupe-combat-pb-bou
- rg-franche-comte-2/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/coupe-combat-pb-
- bourg-franche-comte-2/
-CATEGORIES:Compétition
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Coupe combat PB bourg franche comte
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c5bc80a056abcb53a890@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Championnat combat BFC MCJS
-LOCATION:Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)
-DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
- https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-
- bfc-mcjs/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-comb
- at-bfc-mcjs/
-CATEGORIES:Compétition
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Championnat combat BFC MCJS
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:abfb81cae5f8a7943666@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Championnat combat BFC equipe
-LOCATION:Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)
-DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
- https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-
- bfc-equipe/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-comb
- at-bfc-equipe/
-CATEGORIES:Compétition
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Championnat combat BFC equipe
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ea31df989f0c16561e6e@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Championnat combat BFC veterans
-LOCATION:Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)
-DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
- https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-
- bfc-veterans/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-comb
- at-bfc-veterans/
-CATEGORIES:Compétition
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Championnat combat BFC veterans
+DESCRIPTION:Demain : Préparation aux Grades (intervenant Didier Gaugy)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:732dfa9f76699f4ae6cd@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Stage de Noël (avec AKDC)
@@ -141,10 +66,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fb686ed24523bea3ae@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Passage de grade 5 DAN en Franche-Comté
+LOCATION:7 rue auguste Jouchoux 25000 Besancon
 DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
  //sites.ffkarate.fr/bourgognefranchecomte/event/passage-de-grade-5-dan-en
  -franche-comte/
@@ -158,8 +84,28 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a3e0ffe1ce9d29d5f420@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270116T140000
+DTEND:20270116T170000
+SUMMARY:Préparation Compétition (intervenant Fabien Jourdan)
+LOCATION:Salle d’évolution au Sol - Châtenoy le Royal
+DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
+ https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-competi
+ tion-intervenant-fabien-jourdan-2/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-comp
+ etition-intervenant-fabien-jourdan-2/
+CATEGORIES:Compétition
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Préparation Compétition (intervenant Fabien Jourdan
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aad2fbcfa8860d99dde4@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270117T100000
 DTEND:20270117T123000
 SUMMARY:Stage Régional Karaté Do
@@ -177,7 +123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a4677a35378d2f5daab3@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:OPEN Interrégional Contact
@@ -195,8 +141,27 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:319652e9b7858b169512@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Stage régional kata & kumité
+LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
+DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite
+ -5/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-k
+ ata-kumite-5/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage régional kata & kumité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:63e04030c76cbafc6e1a@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Stage Kumité / Kata
@@ -214,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c390f017ef2f0963edc@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270206T090000
 DTEND:20270206T120000
 SUMMARY:Stage Karaté Santé
@@ -231,25 +196,48 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d1471be431f56a8fa601@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+UID:4b0b0a46db6a1a8b98e1@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-SUMMARY:Stage Kumité / Kata
+SUMMARY:Stage régional kata / kumité
 LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
 DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-kumite/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-kumite/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite
+ -6/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-k
+ ata-kumite-6/
 CATEGORIES:Stage
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Stage Kumité / Kata
+DESCRIPTION:Demain : Stage régional kata / kumité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:61b4bbac4c8a84f93b61@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270227T140000
+DTEND:20270227T170000
+SUMMARY:Rencontre / Cohésion Technico – pédagogique régionale (dés l
+ e 1er Kyu)
+LOCATION:Gymnase Thevenin de l’île St Laurent à Châlon sur Saône
+DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
+ //sites.ffkarate.fr/bourgognefranchecomte/event/rencontre-cohesion-techni
+ co-pedagogique-regionale-des-le-1er-kyu/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/rencontre-cohesi
+ on-technico-pedagogique-regionale-des-le-1er-kyu/
+CATEGORIES:Grades
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Rencontre / Cohésion Technico – pédagogique régi
+ onale (dés le 1er Kyu)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16b598ac2a71746bd979@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Stage Kumité / Kata (date à confirmer)
@@ -267,8 +255,49 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e9b64c38428c6018aec2@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270306T153000
+DTEND:20270306T173000
+SUMMARY:Stage Armes traditionnelles (intervenant Auguste Torregrossa)
+LOCATION:Maison des Sports 2 rue du 11 Novembre 1918 71100 Chalon-sur-Saô
+ ne
+DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
+ /sites.ffkarate.fr/bourgognefranchecomte/event/stage-armes-traditionnelle
+ s-intervenant-auguste-torregrossa-4/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-armes-trad
+ itionnelles-intervenant-auguste-torregrossa-4/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage Armes traditionnelles (intervenant Auguste Torr
+ egrossa)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4335b8ea26a61aae955c@asmb-agenda-ffk
+DTSTAMP:20261201T224837Z
+DTSTART:20270313T140000
+DTEND:20270313T160000
+SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
+LOCATION:Salle d’évolution au Sol - Chatenoy le Royal
+DESCRIPTION:Formation · Régional (Bourgogne-Franche-Comté)\nFiche : htt
+ ps://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage
+ -intervenant-patrick-beaubernard-4/
+URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larb
+ itrage-intervenant-patrick-beaubernard-4/
+CATEGORIES:Formation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Formation à l’arbitrage (intervenant Patrick Beaub
+ ernard)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ff9890ce7a95f5f0174e@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:Stage Kata / Kumité en Franche-Comté
@@ -287,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6664edfbc4b5ee06bcd0@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART:20270619T080000
 DTEND:20270619T140000
 SUMMARY:Passage de Grade 5 DAN
@@ -305,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e70ff450ca86251cd674@asmb-agenda-ffk
-DTSTAMP:20261122T200711Z
+DTSTAMP:20261201T224837Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Séminaire LR / OPEN PB

@@ -1,22 +1,22 @@
 {
     "version": 1,
-    "majLe": "2026-11-22T20:07:11Z",
+    "majLe": "2026-12-01T22:48:37Z",
     "sources": {
         "departemental": {
             "ok": true,
-            "nb": 13,
+            "nb": 12,
             "pages": 2,
             "erreur": ""
         },
         "regional": {
             "ok": true,
-            "nb": 17,
-            "pages": 3,
+            "nb": 18,
+            "pages": 5,
             "erreur": ""
         },
         "national": {
             "ok": true,
-            "nb": 64,
+            "nb": 62,
             "pages": 0,
             "erreur": ""
         }
@@ -27,86 +27,6 @@
         "national": "https://www.ffkarate.fr/calendrier/"
     },
     "evenements": [
-        {
-            "niveau": "national",
-            "type": "competition",
-            "titre": "Karate World Cup",
-            "debut": "2026-11-20",
-            "fin": "2026-11-22",
-            "heures": "",
-            "lieu": "Hangzhou (Chine)",
-            "url": "https://www.ffkarate.fr/calendrier/karate-world-cup/"
-        },
-        {
-            "niveau": "national",
-            "type": "stage",
-            "titre": "Stage national tous grades zone nord",
-            "debut": "2026-11-22",
-            "fin": "2026-11-22",
-            "heures": "",
-            "lieu": "Espace Suzanne REGNIER - Baisieux (59)",
-            "url": "https://www.ffkarate.fr/calendrier/stage-national-tous-grades-zone-nord/"
-        },
-        {
-            "niveau": "regional",
-            "type": "stage",
-            "titre": "Stage Self Defense Féminin",
-            "debut": "2026-11-25",
-            "fin": "2026-11-25",
-            "heures": "19h00 – 21h00",
-            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-self-defense-feminin/"
-        },
-        {
-            "niveau": "regional",
-            "type": "stage",
-            "titre": "Stage de Self Defense Féminin (AKDC)",
-            "debut": "2026-11-25",
-            "fin": "2026-11-25",
-            "heures": "19h00 – 21h00",
-            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-self-defense-feminin-akdc/"
-        },
-        {
-            "niveau": "regional",
-            "type": "competition",
-            "titre": "Coupe combat PB bourg franche comte",
-            "debut": "2026-11-28",
-            "fin": "2026-11-28",
-            "heures": "",
-            "lieu": "Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/coupe-combat-pb-bourg-franche-comte-2/"
-        },
-        {
-            "niveau": "regional",
-            "type": "competition",
-            "titre": "Championnat combat BFC MCJS",
-            "debut": "2026-11-29",
-            "fin": "2026-11-29",
-            "heures": "",
-            "lieu": "Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-bfc-mcjs/"
-        },
-        {
-            "niveau": "regional",
-            "type": "competition",
-            "titre": "Championnat combat BFC equipe",
-            "debut": "2026-11-29",
-            "fin": "2026-11-29",
-            "heures": "",
-            "lieu": "Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-bfc-equipe/"
-        },
-        {
-            "niveau": "regional",
-            "type": "competition",
-            "titre": "Championnat combat BFC veterans",
-            "debut": "2026-11-29",
-            "fin": "2026-11-29",
-            "heures": "",
-            "lieu": "Dojo Alain le Hetet - Chevigny-Saint-Sauveur (21)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/championnat-combat-bfc-veterans/"
-        },
         {
             "niveau": "national",
             "type": "grades",
@@ -126,16 +46,6 @@
             "heures": "",
             "lieu": "Grand Dôme de Villebon - VILLEBON-SUR-YVETTE (91)",
             "url": "https://www.ffkarate.fr/calendrier/championnat-de-france-kata-mcjes-individuels/"
-        },
-        {
-            "niveau": "departemental",
-            "type": "stage-elite",
-            "titre": "Entrainement élite",
-            "debut": "2026-12-06",
-            "fin": "2026-12-06",
-            "heures": "8h30 – 11h30",
-            "lieu": "Dojo Serge Merlet rue de Londres Belfort",
-            "url": "https://sites.ffkarate.fr/territoiredebelfort/event/entrainement-elite-14/"
         },
         {
             "niveau": "national",
@@ -168,12 +78,32 @@
             "url": "https://www.ffkarate.fr/calendrier/formation-continue-optimiser-la-pedagogie-pour-le-public-enfant-module-22/"
         },
         {
+            "niveau": "regional",
+            "type": "formation",
+            "titre": "Formation à l’arbitrage (intervenant Patrick Beaubernard)",
+            "debut": "2026-12-12",
+            "fin": "2026-12-12",
+            "heures": "14h00 – 16h00",
+            "lieu": "Clerval (25)",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage-intervenant-patrick-beaubernard-3/"
+        },
+        {
+            "niveau": "regional",
+            "type": "grades",
+            "titre": "Préparation aux Grades (intervenant Didier Gaugy)",
+            "debut": "2026-12-12",
+            "fin": "2026-12-12",
+            "heures": "14h00 – 16h00",
+            "lieu": "Dojo de Baume les Dames (25)",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-grades-intervenant-didier-gaugy/"
+        },
+        {
             "niveau": "departemental",
             "type": "formation",
             "titre": "Formation Arbitrage et entrainement élite",
             "debut": "2026-12-13",
             "fin": "2026-12-13",
-            "heures": "8h30 – 11h30",
+            "heures": "8h00 – 11h30",
             "lieu": "10 rue de Londres Belfort",
             "url": "https://sites.ffkarate.fr/territoiredebelfort/event/formation-arbitrage-et-entrainement-elite/"
         },
@@ -274,8 +204,18 @@
             "debut": "2027-01-16",
             "fin": "2027-01-16",
             "heures": "",
-            "lieu": "",
+            "lieu": "7 rue auguste Jouchoux 25000 Besancon",
             "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/passage-de-grade-5-dan-en-franche-comte/"
+        },
+        {
+            "niveau": "regional",
+            "type": "competition",
+            "titre": "Préparation Compétition (intervenant Fabien Jourdan)",
+            "debut": "2027-01-16",
+            "fin": "2027-01-16",
+            "heures": "14h00 – 17h00",
+            "lieu": "Salle d’évolution au Sol - Châtenoy le Royal",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-competition-intervenant-fabien-jourdan-2/"
         },
         {
             "niveau": "regional",
@@ -330,6 +270,16 @@
         {
             "niveau": "regional",
             "type": "stage",
+            "titre": "Stage régional kata & kumité",
+            "debut": "2027-01-30",
+            "fin": "2027-01-31",
+            "heures": "",
+            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite-5/"
+        },
+        {
+            "niveau": "regional",
+            "type": "stage",
             "titre": "Stage Kumité / Kata",
             "debut": "2027-01-31",
             "fin": "2027-01-31",
@@ -370,12 +320,12 @@
         {
             "niveau": "regional",
             "type": "stage",
-            "titre": "Stage Kumité / Kata",
+            "titre": "Stage régional kata / kumité",
             "debut": "2027-02-06",
             "fin": "2027-02-07",
             "heures": "",
             "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-kumite/"
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite-6/"
         },
         {
             "niveau": "departemental",
@@ -459,6 +409,16 @@
         },
         {
             "niveau": "regional",
+            "type": "grades",
+            "titre": "Rencontre / Cohésion Technico – pédagogique régionale (dés le 1er Kyu)",
+            "debut": "2027-02-27",
+            "fin": "2027-02-27",
+            "heures": "14h00 – 17h00",
+            "lieu": "Gymnase Thevenin de l’île St Laurent à Châlon sur Saône",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/rencontre-cohesion-technico-pedagogique-regionale-des-le-1er-kyu/"
+        },
+        {
+            "niveau": "regional",
             "type": "stage",
             "titre": "Stage Kumité / Kata (date à confirmer)",
             "debut": "2027-02-27",
@@ -476,6 +436,16 @@
             "heures": "",
             "lieu": "Val de Marne (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-combine-combat-kata-ffk/"
+        },
+        {
+            "niveau": "regional",
+            "type": "stage",
+            "titre": "Stage Armes traditionnelles (intervenant Auguste Torregrossa)",
+            "debut": "2027-03-06",
+            "fin": "2027-03-06",
+            "heures": "15h30 – 17h30",
+            "lieu": "Maison des Sports 2 rue du 11 Novembre 1918 71100 Chalon-sur-Saône",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-armes-traditionnelles-intervenant-auguste-torregrossa-4/"
         },
         {
             "niveau": "departemental",
@@ -514,8 +484,18 @@
             "debut": "2027-03-13",
             "fin": "2027-03-14",
             "heures": "",
-            "lieu": "-- En attente de confirmation de la salle --",
+            "lieu": "UFR STAPS NICE (06) - Campus Sciences du sport",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-shindokai-12/"
+        },
+        {
+            "niveau": "regional",
+            "type": "formation",
+            "titre": "Formation à l’arbitrage (intervenant Patrick Beaubernard)",
+            "debut": "2027-03-13",
+            "fin": "2027-03-13",
+            "heures": "14h00 – 16h00",
+            "lieu": "Salle d’évolution au Sol - Chatenoy le Royal",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage-intervenant-patrick-beaubernard-4/"
         },
         {
             "niveau": "departemental",
