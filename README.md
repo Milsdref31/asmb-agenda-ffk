@@ -1,6 +1,6 @@
 # Agenda FFK de l'ASMB Karaté-do Belfort
 
-Robot qui lit chaque mois les calendriers de la Fédération française de karaté et publie `agenda.json`,
+Robot qui lit chaque semaine les calendriers de la Fédération française de karaté et publie `agenda.json`,
 affiché dans la rubrique « Agenda fédéral » du site du club (https://asmbkaratedo.pages-perso.free.fr/).
 
 | Niveau | Source |
@@ -13,7 +13,7 @@ Pourquoi ici et pas sur le site : l'hébergement Free du club n'a pas le droit d
 
 ## Fonctionnement
 
-- `.github/workflows/agenda.yml` lance `php robot.php` le 1er de chaque mois, et à la demande
+- `.github/workflows/agenda.yml` lance `php robot.php` chaque lundi, et à la demande
   (onglet **Actions › Agenda FFK › Run workflow**).
 - `ffk.php` télécharge et lit les pages, classe chaque rendez-vous :
   niveau (`departemental`, `regional`, `national`) et type (`stage`, `stage-elite`, `competition`, `formation`, `grades`).
@@ -38,6 +38,6 @@ Essai sur son ordinateur : `php robot.php` (PHP 5.6 à 8.x, extensions curl, dom
 
 ## Calendrier scolaire (suivi des jeunes)
 
-`vacances.php` lit chaque mois le calendrier scolaire officiel de la zone A (académie de Besançon, donc Territoire de Belfort)
+`vacances.php` lit chaque semaine le calendrier scolaire officiel de la zone A (académie de Besançon, donc Territoire de Belfort)
 sur data.education.gouv.fr et écrit `vacances.json`. Le suivi des jeunes du site s'en sert pour ses périodes
 (de la reprise des cours jusqu'aux vacances suivantes). Si la source ne répond pas, le fichier précédent est gardé.

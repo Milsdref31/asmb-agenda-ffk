@@ -1,7 +1,7 @@
 <?php
 /*
  * ASMB : robot du calendrier scolaire (zone A, académie de Besançon, donc Territoire de Belfort).
- * Lancé avec l'agenda FFK, une fois par mois (.github/workflows/agenda.yml), ou à la main : php vacances.php
+ * Lancé avec l'agenda FFK, une fois par semaine (.github/workflows/agenda.yml), ou à la main : php vacances.php
  * Lit le jeu de données officiel « Le calendrier scolaire » de l'Éducation nationale (data.education.gouv.fr)
  * et écrit vacances.json : [{nom, debut, reprise}], debut = premier jour de vacances, reprise = retour en classe.
  * Le suivi des jeunes du site (périodes « de la reprise aux vacances suivantes ») s'en sert pour les années à venir.

@@ -1,12 +1,12 @@
 # Robot de l'agenda fédéral de l'ASMB Karaté-do Belfort.
-# Le 1er de chaque mois (et à la demande : onglet Actions › Agenda FFK › Run workflow),
+# Chaque lundi (et à la demande : onglet Actions › Agenda FFK › Run workflow),
 # lit les calendriers de la FFK et met à jour agenda.json, affiché par le site du club,
 # puis le calendrier scolaire de la zone A (vacances.json), utilisé par le suivi des jeunes.
 name: Agenda FFK
 
 on:
   schedule:
-    - cron: "17 4 1 * *"   # le 1er du mois vers 5 h (heure de Paris)
+    - cron: "17 4 * * 1"   # chaque lundi vers 5 h (heure de Paris)
   workflow_dispatch:
 
 permissions:

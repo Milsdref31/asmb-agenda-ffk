@@ -1,6 +1,6 @@
 <?php
 /*
- * ASMB : robot de l'agenda fédéral. Lancé une fois par mois par GitHub Actions (.github/workflows/agenda.yml),
+ * ASMB : robot de l'agenda fédéral. Lancé chaque semaine (le lundi) par GitHub Actions (.github/workflows/agenda.yml),
  * ou à la main : php robot.php
  * Lit les trois calendriers de la FFK (voir ffk.php) et écrit agenda.json, que le site du club affiche.
  *
@@ -44,7 +44,7 @@ $sortie = array(
 file_put_contents($fichier, json_encode($sortie, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n");
 
 /* Agendas à s'abonner (.ics), un par choix de filtres du site : ics/<niveau>-<type>.ics, « tous » pour tout.
-   Le téléphone ou Google Agenda les relisent tout seuls : les rendez-vous suivent la mise à jour mensuelle. */
+   Le téléphone ou Google Agenda les relisent tout seuls : les rendez-vous suivent la mise à jour hebdomadaire. */
 $NIVEAUX = array('tous', 'departemental', 'regional', 'national');
 $TYPES = array('tous', 'stage', 'stage-elite', 'competition', 'formation', 'grades');
 $NOM_NIV = array('tous' => '', 'departemental' => ' départemental', 'regional' => ' régional', 'national' => ' national');
