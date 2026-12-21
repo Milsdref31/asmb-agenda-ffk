@@ -1,22 +1,22 @@
 {
     "version": 1,
-    "majLe": "2026-12-01T22:48:37Z",
+    "majLe": "2026-12-21T11:44:40Z",
     "sources": {
         "departemental": {
             "ok": true,
-            "nb": 12,
+            "nb": 10,
             "pages": 2,
             "erreur": ""
         },
         "regional": {
             "ok": true,
-            "nb": 18,
+            "nb": 14,
             "pages": 5,
             "erreur": ""
         },
         "national": {
             "ok": true,
-            "nb": 62,
+            "nb": 60,
             "pages": 0,
             "erreur": ""
         }
@@ -27,116 +27,6 @@
         "national": "https://www.ffkarate.fr/calendrier/"
     },
     "evenements": [
-        {
-            "niveau": "national",
-            "type": "grades",
-            "titre": "Passage de grade de 6ème dan +50 ans Zone Nord",
-            "debut": "2026-12-04",
-            "fin": "2026-12-04",
-            "heures": "",
-            "lieu": "Gymnase de la Vanne - Montrouge (92)",
-            "url": "https://www.ffkarate.fr/calendrier/passage-de-grade-de-6eme-dan-50-ans-zone-nord-2/"
-        },
-        {
-            "niveau": "national",
-            "type": "competition",
-            "titre": "Championnat de France kata – MCJES",
-            "debut": "2026-12-05",
-            "fin": "2026-12-06",
-            "heures": "",
-            "lieu": "Grand Dôme de Villebon - VILLEBON-SUR-YVETTE (91)",
-            "url": "https://www.ffkarate.fr/calendrier/championnat-de-france-kata-mcjes-individuels/"
-        },
-        {
-            "niveau": "national",
-            "type": "competition",
-            "titre": "Karate 1 – Youth League",
-            "debut": "2026-12-10",
-            "fin": "2026-12-13",
-            "heures": "",
-            "lieu": "Venise - Italie",
-            "url": "https://www.ffkarate.fr/calendrier/karate-1-youth-league/"
-        },
-        {
-            "niveau": "national",
-            "type": "grades",
-            "titre": "Passage de grade de 6ème dan +50 ans Zone Sud",
-            "debut": "2026-12-11",
-            "fin": "2026-12-11",
-            "heures": "",
-            "lieu": "Centre National d'Entrainement - CASTELNAU-LE-LEZ (34)",
-            "url": "https://www.ffkarate.fr/calendrier/passage-de-grade-de-6eme-dan-50-ans-zone-sud-2/"
-        },
-        {
-            "niveau": "national",
-            "type": "formation",
-            "titre": "Optimiser la pédagogie pour le public enfant",
-            "debut": "2026-12-12",
-            "fin": "2026-12-12",
-            "heures": "",
-            "lieu": "Fédération Française de Karaté - CREPS Ile-de-France - Chatenay-Malabry (92)",
-            "url": "https://www.ffkarate.fr/calendrier/formation-continue-optimiser-la-pedagogie-pour-le-public-enfant-module-22/"
-        },
-        {
-            "niveau": "regional",
-            "type": "formation",
-            "titre": "Formation à l’arbitrage (intervenant Patrick Beaubernard)",
-            "debut": "2026-12-12",
-            "fin": "2026-12-12",
-            "heures": "14h00 – 16h00",
-            "lieu": "Clerval (25)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage-intervenant-patrick-beaubernard-3/"
-        },
-        {
-            "niveau": "regional",
-            "type": "grades",
-            "titre": "Préparation aux Grades (intervenant Didier Gaugy)",
-            "debut": "2026-12-12",
-            "fin": "2026-12-12",
-            "heures": "14h00 – 16h00",
-            "lieu": "Dojo de Baume les Dames (25)",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-grades-intervenant-didier-gaugy/"
-        },
-        {
-            "niveau": "departemental",
-            "type": "formation",
-            "titre": "Formation Arbitrage et entrainement élite",
-            "debut": "2026-12-13",
-            "fin": "2026-12-13",
-            "heures": "8h00 – 11h30",
-            "lieu": "10 rue de Londres Belfort",
-            "url": "https://sites.ffkarate.fr/territoiredebelfort/event/formation-arbitrage-et-entrainement-elite/"
-        },
-        {
-            "niveau": "national",
-            "type": "competition",
-            "titre": "Championnat de France combats – cadets",
-            "debut": "2026-12-19",
-            "fin": "2026-12-19",
-            "heures": "",
-            "lieu": "Grand Dôme de Villebon - VILLEBON-SUR-YVETTE (91)",
-            "url": "https://www.ffkarate.fr/calendrier/championnat-de-france-combats-cadets-individuels-2/"
-        },
-        {
-            "niveau": "regional",
-            "type": "stage",
-            "titre": "Stage de Noël (avec AKDC)",
-            "debut": "2026-12-19",
-            "fin": "2026-12-19",
-            "heures": "",
-            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-noel-avec-akdc/"
-        },
-        {
-            "niveau": "national",
-            "type": "competition",
-            "titre": "Championnat de France combats – U21",
-            "debut": "2026-12-20",
-            "fin": "2026-12-20",
-            "heures": "",
-            "lieu": "Grand Dôme de Villebon - VILLEBON-SUR-YVETTE (91)",
-            "url": "https://www.ffkarate.fr/calendrier/championnat-de-france-combats-espoirs-ind-eq/"
-        },
         {
             "niveau": "national",
             "type": "competition",
@@ -154,7 +44,7 @@
             "debut": "2027-01-09",
             "fin": "2027-01-10",
             "heures": "",
-            "lieu": "Marseille (13)",
+            "lieu": "Palais des Sports - Marseille (13)",
             "url": "https://www.ffkarate.fr/calendrier/championnat-de-france-combats-juniors-individuels/"
         },
         {
@@ -250,22 +140,22 @@
         {
             "niveau": "national",
             "type": "competition",
-            "titre": "Coupe de France kyokushinkaï combats/kata",
-            "debut": "2027-01-30",
-            "fin": "2027-01-31",
-            "heures": "",
-            "lieu": "Val de Marne (94)",
-            "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-kyokushinkai-combat-kata/"
-        },
-        {
-            "niveau": "regional",
-            "type": "competition",
-            "titre": "OPEN Interrégional Contact",
+            "titre": "Coupe de France Nanbudo",
             "debut": "2027-01-30",
             "fin": "2027-01-30",
             "heures": "",
-            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
-            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/open-interregional-contact/"
+            "lieu": "Dojo Francis MASTRAN - Septemes-les-Vallons (13)",
+            "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-nanbudo-11/"
+        },
+        {
+            "niveau": "national",
+            "type": "competition",
+            "titre": "Coupe de France kyokushinkai combats/kata",
+            "debut": "2027-01-30",
+            "fin": "2027-01-31",
+            "heures": "",
+            "lieu": "Palais des sports Maurice THOREZ - Vitry-sur-Seine (94)",
+            "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-kyokushinkai-combat-kata/"
         },
         {
             "niveau": "regional",
@@ -304,8 +194,18 @@
             "debut": "2027-02-06",
             "fin": "2027-02-06",
             "heures": "",
-            "lieu": "Lormont (33)",
+            "lieu": "Dojo des Iris - Lormont (33)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-wado-ryu-individuels/"
+        },
+        {
+            "niveau": "national",
+            "type": "stage",
+            "titre": "Stage Shito Ryu zone Sud",
+            "debut": "2027-02-06",
+            "fin": "2027-02-06",
+            "heures": "",
+            "lieu": "Centre National d'Entrainement - CASTELNAU-LE-LEZ (34)",
+            "url": "https://www.ffkarate.fr/calendrier/stage-shito-ryu-zone-sud/"
         },
         {
             "niveau": "regional",
@@ -336,16 +236,6 @@
             "heures": "8h30 – 11h30",
             "lieu": "Dojo Serge Merlet rue de Londres Belfort",
             "url": "https://sites.ffkarate.fr/territoiredebelfort/event/entrainement-elite-16/"
-        },
-        {
-            "niveau": "departemental",
-            "type": "stage",
-            "titre": "Stage passage de grades",
-            "debut": "2027-02-13",
-            "fin": "2027-02-13",
-            "heures": "14h00 – 18h00",
-            "lieu": "Gymnase Diderot rue de Zaporodjie 90000 Belfort",
-            "url": "https://sites.ffkarate.fr/territoiredebelfort/event/stage-passage-de-grades/"
         },
         {
             "niveau": "national",
@@ -434,7 +324,7 @@
             "debut": "2027-03-06",
             "fin": "2027-03-06",
             "heures": "",
-            "lieu": "Val de Marne (94)",
+            "lieu": "Gymnase Paul Eluard - Vitry-sur-Seine (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-combine-combat-kata-ffk/"
         },
         {
@@ -450,7 +340,7 @@
         {
             "niveau": "departemental",
             "type": "grades",
-            "titre": "Passage de Grades 2ème à 4ème dan",
+            "titre": "Stage passage de Grades avec Jacques Jaillot",
             "debut": "2027-03-07",
             "fin": "2027-03-07",
             "heures": "8h30 – 11h30",
@@ -514,8 +404,28 @@
             "debut": "2027-03-20",
             "fin": "2027-03-21",
             "heures": "",
-            "lieu": "-- En attente de confirmation de la salle --",
+            "lieu": "Gymnase Paul Eluard - Vitry-sur-Seine (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-shorinji-kempo-14/"
+        },
+        {
+            "niveau": "national",
+            "type": "stage",
+            "titre": "Stage Shito Ryu Zone Nord",
+            "debut": "2027-03-20",
+            "fin": "2027-03-20",
+            "heures": "",
+            "lieu": "Centre sportif Le Roseau - LE PERRAY-EN-YVELINES (78)",
+            "url": "https://www.ffkarate.fr/calendrier/stage-shito-ryu-zone-nord/"
+        },
+        {
+            "niveau": "national",
+            "type": "stage",
+            "titre": "Séminaire national shotokai karate do",
+            "debut": "2027-03-20",
+            "fin": "2027-03-21",
+            "heures": "",
+            "lieu": "Centre National d'Entrainement - CASTELNAU-LE-LEZ (34)",
+            "url": "https://www.ffkarate.fr/calendrier/seminaire-national-shotokai-karate-do-3/"
         },
         {
             "niveau": "national",
@@ -546,6 +456,16 @@
             "heures": "",
             "lieu": "Val de Marne (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-kobudo-traditionnel-7/"
+        },
+        {
+            "niveau": "national",
+            "type": "competition",
+            "titre": "Coupe internationale Kofukan",
+            "debut": "2027-04-03",
+            "fin": "2027-04-03",
+            "heures": "",
+            "lieu": "Halle des sports Colette Besson - Villejuif (94)",
+            "url": "https://www.ffkarate.fr/calendrier/coupe-internationale-kofukan/"
         },
         {
             "niveau": "national",
@@ -604,7 +524,7 @@
             "debut": "2027-04-24",
             "fin": "2027-04-24",
             "heures": "",
-            "lieu": "-- En attente de confirmation de la salle --",
+            "lieu": "Palais des sports - Vitry-sur-Seine (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-combat-minimes/"
         },
         {
@@ -614,7 +534,7 @@
             "debut": "2027-04-25",
             "fin": "2027-04-25",
             "heures": "",
-            "lieu": "-- En attente de confirmation de la salle --",
+            "lieu": "Palais des sports - Vitry-sur-Seine (94)",
             "url": "https://www.ffkarate.fr/calendrier/coupe-de-france-combat-juniors/"
         },
         {

@@ -8,11 +8,11 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:9168ada02b714315b2a5@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+UID:48224a3d3372e48df5ea@asmb-agenda-ffk
+DTSTAMP:20261221T114440Z
 DTSTART:20270307T083000
 DTEND:20270307T113000
-SUMMARY:Passage de Grades 2ème à 4ème dan
+SUMMARY:Stage passage de Grades avec Jacques Jaillot
 LOCATION:Dojo Serge Merlet rue de Londres Belfort
 DESCRIPTION:Grades · Départemental (Territoire de Belfort)\nFiche : http
  s://sites.ffkarate.fr/territoiredebelfort/event/passage-de-grades-3/
@@ -21,13 +21,13 @@ URL:https://sites.ffkarate.fr/territoiredebelfort/event/passage-de-grades-
 CATEGORIES:Grades
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Demain : Passage de Grades 2ème à 4ème dan
+DESCRIPTION:Demain : Stage passage de Grades avec Jacques Jaillot
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ab396ab846205b9fee84@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270606T081100
 DTEND:20270606T113000
 SUMMARY:Passage de grades 2éme à 4ème dan

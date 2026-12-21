@@ -7,4 +7,56 @@ X-WR-CALNAME:Stages FFK national (ASMB Karaté)
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:c461b9fdc48f6dc920e7@asmb-agenda-ffk
+DTSTAMP:20261221T114440Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Stage Shito Ryu zone Sud
+LOCATION:Centre National d'Entrainement - CASTELNAU-LE-LEZ (34)
+DESCRIPTION:Stage · National\nFiche : https://www.ffkarate.fr/calendrier/
+ stage-shito-ryu-zone-sud/
+URL:https://www.ffkarate.fr/calendrier/stage-shito-ryu-zone-sud/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage Shito Ryu zone Sud
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27ee8ff2a86dbf0e7be8@asmb-agenda-ffk
+DTSTAMP:20261221T114440Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Stage Shito Ryu Zone Nord
+LOCATION:Centre sportif Le Roseau - LE PERRAY-EN-YVELINES (78)
+DESCRIPTION:Stage · National\nFiche : https://www.ffkarate.fr/calendrier/
+ stage-shito-ryu-zone-nord/
+URL:https://www.ffkarate.fr/calendrier/stage-shito-ryu-zone-nord/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Stage Shito Ryu Zone Nord
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5bb54d37be946980b15f@asmb-agenda-ffk
+DTSTAMP:20261221T114440Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Séminaire national shotokai karate do
+LOCATION:Centre National d'Entrainement - CASTELNAU-LE-LEZ (34)
+DESCRIPTION:Stage · National\nFiche : https://www.ffkarate.fr/calendrier/
+ seminaire-national-shotokai-karate-do-3/
+URL:https://www.ffkarate.fr/calendrier/seminaire-national-shotokai-karate-
+ do-3/
+CATEGORIES:Stage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Séminaire national shotokai karate do
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

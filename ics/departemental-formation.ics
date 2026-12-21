@@ -7,23 +7,4 @@ X-WR-CALNAME:Formations FFK départemental (ASMB Karaté)
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:005e2424a6254fc37aed@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
-DTSTART:20261213T080000
-DTEND:20261213T113000
-SUMMARY:Formation Arbitrage et entrainement élite
-LOCATION:10 rue de Londres Belfort
-DESCRIPTION:Formation · Départemental (Territoire de Belfort)\nFiche : h
- ttps://sites.ffkarate.fr/territoiredebelfort/event/formation-arbitrage-et
- -entrainement-elite/
-URL:https://sites.ffkarate.fr/territoiredebelfort/event/formation-arbitrag
- e-et-entrainement-elite/
-CATEGORIES:Formation
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Formation Arbitrage et entrainement élite
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
 END:VCALENDAR

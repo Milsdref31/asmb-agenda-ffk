@@ -8,65 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:76e645266672323b12cc@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
-DTSTART:20261212T140000
-DTEND:20261212T160000
-SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
-LOCATION:Clerval (25)
-DESCRIPTION:Formation · Régional (Bourgogne-Franche-Comté)\nFiche : htt
- ps://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larbitrage
- -intervenant-patrick-beaubernard-3/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/formation-a-larb
- itrage-intervenant-patrick-beaubernard-3/
-CATEGORIES:Formation
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Formation à l’arbitrage (intervenant Patrick Beaub
- ernard)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eb2866b5a2827903f248@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
-DTSTART:20261212T140000
-DTEND:20261212T160000
-SUMMARY:Préparation aux Grades (intervenant Didier Gaugy)
-LOCATION:Dojo de Baume les Dames (25)
-DESCRIPTION:Grades · Régional (Bourgogne-Franche-Comté)\nFiche : https:
- //sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-grades-in
- tervenant-didier-gaugy/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/preparation-aux-
- grades-intervenant-didier-gaugy/
-CATEGORIES:Grades
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Préparation aux Grades (intervenant Didier Gaugy)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:732dfa9f76699f4ae6cd@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Stage de Noël (avec AKDC)
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Stage · Régional (Bourgogne-Franche-Comté)\nFiche : https:/
- /sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-noel-avec-akdc/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-de-noel-av
- ec-akdc/
-CATEGORIES:Stage
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : Stage de Noël (avec AKDC)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b2fb686ed24523bea3ae@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Passage de grade 5 DAN en Franche-Comté
@@ -85,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e0ffe1ce9d29d5f420@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270116T140000
 DTEND:20270116T170000
 SUMMARY:Préparation Compétition (intervenant Fabien Jourdan)
@@ -105,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aad2fbcfa8860d99dde4@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270117T100000
 DTEND:20270117T123000
 SUMMARY:Stage Régional Karaté Do
@@ -122,27 +65,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a4677a35378d2f5daab3@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:OPEN Interrégional Contact
-LOCATION:Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur
-DESCRIPTION:Compétition · Régional (Bourgogne-Franche-Comté)\nFiche : 
- https://sites.ffkarate.fr/bourgognefranchecomte/event/open-interregional-
- contact/
-URL:https://sites.ffkarate.fr/bourgognefranchecomte/event/open-interregion
- al-contact/
-CATEGORIES:Compétition
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Demain : OPEN Interrégional Contact
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:319652e9b7858b169512@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Stage régional kata & kumité
@@ -161,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:63e04030c76cbafc6e1a@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Stage Kumité / Kata
@@ -179,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c390f017ef2f0963edc@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270206T090000
 DTEND:20270206T120000
 SUMMARY:Stage Karaté Santé
@@ -197,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b0b0a46db6a1a8b98e1@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:Stage régional kata / kumité
@@ -216,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:61b4bbac4c8a84f93b61@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270227T140000
 DTEND:20270227T170000
 SUMMARY:Rencontre / Cohésion Technico – pédagogique régionale (dés l
@@ -237,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16b598ac2a71746bd979@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Stage Kumité / Kata (date à confirmer)
@@ -256,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9b64c38428c6018aec2@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270306T153000
 DTEND:20270306T173000
 SUMMARY:Stage Armes traditionnelles (intervenant Auguste Torregrossa)
@@ -277,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4335b8ea26a61aae955c@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270313T140000
 DTEND:20270313T160000
 SUMMARY:Formation à l’arbitrage (intervenant Patrick Beaubernard)
@@ -297,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff9890ce7a95f5f0174e@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:Stage Kata / Kumité en Franche-Comté
@@ -316,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6664edfbc4b5ee06bcd0@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART:20270619T080000
 DTEND:20270619T140000
 SUMMARY:Passage de Grade 5 DAN
@@ -334,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e70ff450ca86251cd674@asmb-agenda-ffk
-DTSTAMP:20261201T224837Z
+DTSTAMP:20261221T114440Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Séminaire LR / OPEN PB
