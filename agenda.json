@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "majLe": "2026-12-21T11:44:40Z",
+    "majLe": "2026-12-28T12:59:44Z",
     "sources": {
         "departemental": {
             "ok": true,
@@ -10,13 +10,13 @@
         },
         "regional": {
             "ok": true,
-            "nb": 14,
+            "nb": 16,
             "pages": 5,
             "erreur": ""
         },
         "national": {
             "ok": true,
-            "nb": 60,
+            "nb": 61,
             "pages": 0,
             "erreur": ""
         }
@@ -166,6 +166,16 @@
             "heures": "",
             "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
             "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-regional-kata-kumite-5/"
+        },
+        {
+            "niveau": "national",
+            "type": "stage",
+            "titre": "Stage de karaté Vétérans (+ de 55 ans)",
+            "debut": "2027-01-31",
+            "fin": "2027-01-31",
+            "heures": "",
+            "lieu": "CREPS - Chatenay-Malabry (92)",
+            "url": "https://www.ffkarate.fr/calendrier/stage-de-karate-veterans-de-55-ans/"
         },
         {
             "niveau": "regional",
@@ -856,6 +866,26 @@
             "heures": "",
             "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
             "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/seminaire-lr-open-pb/"
+        },
+        {
+            "niveau": "regional",
+            "type": "stage",
+            "titre": "Stage Combat avec LAMYA MATOUB",
+            "debut": "2027-06-27",
+            "fin": "2027-06-27",
+            "heures": "",
+            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-combat-avec-lamya-matoub/"
+        },
+        {
+            "niveau": "regional",
+            "type": "stage",
+            "titre": "Stage KATA avec Serge CHOURAQUI",
+            "debut": "2027-06-27",
+            "fin": "2027-06-27",
+            "heures": "",
+            "lieu": "Dojo Alain le Hetet rue Sacha Distel 21800 Chevigny Saint Sauveur",
+            "url": "https://sites.ffkarate.fr/bourgognefranchecomte/event/stage-kata-avec-serge-chouraqui/"
         },
         {
             "niveau": "national",
